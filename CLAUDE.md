@@ -28,3 +28,6 @@ A prayer-times app: Vite + React web app (`app/`), Node + SQLite server (`server
 
 ## AI rules (Lacuna)
 Lacuna Scheme is only for controlling the AI: the model writes one Scheme form, `checkForm` checks its syntax tree (allowed verb, right argument kinds), then `act` runs it. UI stays in React. The SDK lives in Google Drive and is never committed. No AI gives religious rulings.
+
+## Other projects (not Salat)
+Notes for separate products live in Google Drive, in the `code/` folder: `MOCK-SHOP.md` (the Mock Shop game design work) and `LACUNA-PLATFORM-NOTES.md` (what Alfred's platform can do). Read them only when the task is about those products. Never mix them with Salat.
